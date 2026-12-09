@@ -3,20 +3,24 @@
 </p>
 
 <h1 align="center">EdelsDom</h1>
-<p align="center"><i>Cloud & AI Security Architecture Bug Bounty Aspirant</i></p>
+<p align="center"><i>IT Business Analyst | AI self Instructor | Offensive Security Driven</i></p>
 
 ---
 
 ### 🛡️ Core Mandate
-* **Adversarial AI Risk Analytics**: Specialized in model constraint circumvention, model influence, and prompt injection (OWASP LLM Top 10).
-* **Cloud Infrastructure Topology**: Exploitation of misconfigured state templates, orchestrator boundary leaks, and CI/CD transport manipulation.
-* **Training Pathways Completed**: TryHackMe AI Security Learning Path | DevSecOps
+* **Mindset**: Questioning nature | "The best defense is the Attack" | "What pieces can be linked together to make it possible"
+* **TryHackMe**: Top 1% Active member | Diamond League winner | Current Jr. Penetration Tester Path-Followed by Web App pentesting.
+* **Training Pathways Completed**: TryHackMe AI Security Learning Path | DevSecOps.
 
-### 🌐 System Infrastructure Tracking
-- TBD 🚧
+---
+
+### 🧐 Areas of Interest
+* **Artificial Intelligence** 
+* **Programming productive systems | optimize workflows**
+* **Web2 & Web3 Security (Offensive driven for a purple approach)** 
 
 ### 🎯Goals
-* Succeed as Bug Bounty Hunter in the domains of: Cloud Security, IaC, AI.
+* Build systems that help people to be more productive in their daily tasks regardless of the environment or industry. 
 ---
 <p align="center">
   <sub>Identity and Visual Assets ™ EdelsDom, 2026. All Rights Reserved.</sub>
